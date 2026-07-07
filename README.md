@@ -76,7 +76,7 @@ memoire/
 
 ## Dataset
 
-The `test_dataset_final.csv` was created from four public corpora:
+The `test_dataset_final.csv` was built by combining 4 public corpora sourced from the [Phishing Email Dataset](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset) on Kaggle:
 
 | Source | Type | Count |
 |---|---|---|
